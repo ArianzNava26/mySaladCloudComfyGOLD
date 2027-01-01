@@ -1,4 +1,2 @@
 echo 'Kita Mulai Proses Download Sekarang!'
-bash MyAIStuff01/a.sh
-
-
+bash mySaladCloudComfyGOLD/a.sh

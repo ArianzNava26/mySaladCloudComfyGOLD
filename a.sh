@@ -179,4 +179,4 @@ log "----------------------------------------------------------------"
 log "SUCCESS: all six Wan 2.2 I2V model files are present and verified."
 log "ComfyUI can now rescan the model folders. Refresh the model list or restart ComfyUI."
 log "Download log saved at: $LOG_FILE"
-bash MyAIStuff01/b.sh
+bash mySaladCloudComfyGOLD/b.sh
